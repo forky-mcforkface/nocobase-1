@@ -69,7 +69,7 @@
     "fix": "pnpm lint:fix && pnpm format"
   },
   "dependencies": {
-    "cron-parser": "^5.10.0",
+    "cron-parser": "^5.10.1",
     "hono": "catalog:",
     "zod": "catalog:"
   },
